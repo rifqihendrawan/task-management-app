@@ -1,0 +1,11 @@
+import TaskItem from "./TaskItem";
+
+export default function TaskList({ tasks, fetchTasks }) {
+  return (
+    <ul>
+      {tasks.map(task => (
+        <TaskItem key={task._id} task={task} fetchTasks={fetchTasks} />
+      ))}
+    </ul>
+  );
+}
